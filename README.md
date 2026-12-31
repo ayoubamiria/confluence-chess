@@ -2,6 +2,18 @@
 
 Un jeu d’échecs sur 12 × 8 avec deux nouvelles pièces et deux façons de gagner. Retrouvez la disposition de départ, les déplacements et les conventions dans [GAME_RULES.md](GAME_RULES.md).
 
+## Organisation du projet
+
+| Dossier | Contenu |
+| --- | --- |
+| `public/` | Application web, moteur de jeu et agents IA utilisés par l’application. |
+| `server/` | Serveur HTTP, persistance SQLite et migrations. |
+| `scripts/` | Simulations en ligne de commande. |
+| `test/` | Tests du moteur, du serveur et du navigateur. |
+| [`docs/`](docs/README.md) | Rapport final, cahier des charges, notebooks de conception et d’IA, archives des sources et des expériences. |
+
+Les documents et archives de recherche sont conservés séparément du code de l’application. Consultez [l’index documentaire](docs/README.md) pour retrouver chaque fichier.
+
 ## Démarrer
 
 Avec Node.js **22.13 ou supérieur**, ouvrez un terminal dans le dossier du projet.
